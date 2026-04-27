@@ -1,0 +1,14 @@
+html,
+body {
+	margin: 0;
+	padding: 0;
+}
+canvas {
+	display: block;
+}
+
+#sketch2 {
+	position: absolute;
+	top: 100px;
+	left: 100px;
+}
